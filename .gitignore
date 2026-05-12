@@ -1,0 +1,30 @@
+# Private working state — not part of the public hook
+.claude/
+.omc/
+
+# OMC fork checkout (separate project)
+oh-my-claudecode/
+
+# Unrelated work that happens to share this folder
+# (popup-fix preload, silent-shell debugging, etc.)
+silent-*.cs
+silent-*.exe
+silent-*.log
+silent-*.txt
+windowshide-preload.cjs
+preload-loaded.log
+proc-trace.ps1
+old-shell-user.txt
+
+# Generic file types not used by the hook itself
+*.log
+*.exe
+*.cs
+*.ps1
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
